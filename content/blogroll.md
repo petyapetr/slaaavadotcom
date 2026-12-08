@@ -11,10 +11,9 @@ A collection of websites and newsletters from people whom I admire and read regu
 
 - [Armin Ronacher](https://lucumr.pocoo.org/about/)’s blog
 - [Ben Kuhn](https://www.benkuhn.net/)’s blog
+- [Blain Smith](https://blainsmith.com/)'s blog
 - [David Crawshaw](https://crawshaw.io/)’s blog
 - [Industrial Empathy](https://www.industrialempathy.com/), Malte Ulb's blog
-- [Julia Evan](https://jvns.ca/)’s blog
-- [Matthias Ott](https://matthiasott.com/)'s blog
 - [Nicki Tonsky](https://tonsky.me/)’s blog
 - [Sean Goedecke](https://www.seangoedecke.com/)’s blog
 - [Thorsten Ball](https://thorstenball.com/)’s blog and [newsletter](https://substack.com/@thorstenball)
@@ -23,5 +22,7 @@ A collection of websites and newsletters from people whom I admire and read regu
 
 ## Trail
 
+- [Speedhiman](https://bendhiman.substack.com/), Ben Dhiman's newsletter and [irunfar](https://www.irunfar.com/category/columns/ben-dhimans-column) column
 - [Chasing Trail](https://www.chasing-trail.com/), Caleb Olson’s newsletter
 - [Rod Farvard](https://www.rodfarvardultra.com/)’s blog
+- Zach Miller's [irunfar](https://www.irunfar.com/author/zmiller) column
