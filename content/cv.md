@@ -2,11 +2,11 @@
 
 [slava.zakharov@mailbox.org](mailto:slava.zakharov@mailbox.org) | [https://github.com/petyapetr](https://github.com/petyapetr) | [slaaava.com](https://slaaava.com) | he/him
 
-I’m a web developer, with 5+ years of experience, passionate about making geospatial apps for the web. My process is driven by the problem itself, not the technology used to solve it. I strive to build simple and explicit products, where form follows function and complexity matches necessity.
+I’m a developer, with 5+ years of experience, passionate about making geospatial apps for the web. My process is driven by the problem itself, not the technology used to solve it. I strive to build simple and explicit products, where form follows function and complexity matches necessity.
 
 ## Experience
 
-**Lead Software Developer — Geovibe CJSC**
+**Engineering Lead — Geovibe CJSC**
 
 _November 2023 — Present_
 
@@ -24,26 +24,6 @@ _July 2021 — August 2022_
 
 Assisted in developing the core web GIS product across the stack under senior developers' guidance. Gained experience in integrating third-party mapping libraries and APIs, setting the stage for a promotion.
 
-## Other
-
-**Software Developer — Helpdesk Foundation**
-
-_February 2025_
-
-I extended Supabase backend to allows users to leave and read messages alongside side with their donations.
-
-**Tutor — Freelance**
-
-_April 2024 — May 2025_
-
-I provided one-on-one tutoring in web development fundamentals for a high school student, guiding them in building their first couple of websites.
-
-**Software Developer — Volunteers Tbilisi**
-
-_April 2024 – July 2024_
-
-I developed a serverless proof of concept application for a non-profit aid hotline, streamlining helpdesk requests with automations and webhook integrations.
-
 ## Education
 
 **BS — State University of Architecture and Civil Engineering, Saint-Petersburg, Russia**
@@ -54,12 +34,4 @@ Urban Planning
 
 ## Skills
 
-Javascript, Typescript, Node.js, HTML, CSS, Svelte, React, Vue, Fastify, Express, Tailwind, ArcGIS API, OpenLayers, Turf.js, MapLibre GL JS, SQL, SQLite, Postgres, PostGIS, GeoServer, CI/CD, Git, Caddy, OpenDroneMap
-
-## Certificates
-
-**Trinity College Examination — Rugby, GB**
-
-_July 2016_
-
-C1 Level in Spoken English
+Javascript, Typescript, Node.js, HTML, CSS, Svelte, React, Vue, Fastify, Express, Tailwind, ArcGIS API, OpenLayers, Turf.js, MapLibre GL JS, SQL, SQLite, Postgres, PostGIS, GeoServer, CI/CD, Git
